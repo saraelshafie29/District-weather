@@ -1,0 +1,7 @@
+thresholds:
+  heavy_rain_mm: 30.0
+  strong_wind_kmh: 50.0
+
+forecast:
+  days_ahead: 7
+  alert_window_days: 3
